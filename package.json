@@ -1,0 +1,23 @@
+{
+  "name": "express",
+  "version": "1.0.0",
+  "description": "learning express",
+  "homepage": "https://github.com/Nightwing-007/Learn-Express#readme",
+  "bugs": {
+    "url": "https://github.com/Nightwing-007/Learn-Express/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nightwing-007/Learn-Express.git"
+  },
+  "license": "ISC",
+  "author": "Deepak",
+  "type": "commonjs",
+  "main": "User/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

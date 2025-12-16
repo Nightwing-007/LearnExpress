@@ -1,0 +1,26 @@
+[
+  {
+    "id":1,
+    "name":"Alice Johnson",
+    "email":"alice@example.com",
+    "createdAt":"2024-11-20T10:15:00Z"
+  },
+  {
+    "id":2,
+    "name":"Bob Smith",
+    "email":"bob@example.com",
+    "createdAt":"2024-12-05T09:00:00Z"
+  },
+  {
+    "id":3,
+    "name":"Charlie Lee",
+    "email":"charlie@example.com",
+    "createdAt":"2025-01-10T14:30:00Z"
+  },
+  {
+    "id":4,
+    "name":"Gowshekan",
+    "email":"gowshekan@example.com",
+    "createdAt":"2025-12-15 10:15"
+  }
+]
